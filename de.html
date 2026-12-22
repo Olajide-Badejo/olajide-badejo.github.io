@@ -66,7 +66,7 @@
             </li>
             <li class="work-item">
               <a href="https://github.com/Olajide-Badejo/MLIR-Backend-for-an-Edge-NPU" target="_blank" rel="noopener">MLIR-Backend-for-an-Edge-NPU</a>
-              <p>Ein Deep-Learning-Compiler-Backend, das ONNX über eigene MLIR-Dialekte in einen binären Befehlsstrom für eine simulierte NPU übersetzt. Bei LeNet senkt -O2 die Instruktionszahl von 91 auf 70, die simulierten Zyklen von 23.421 auf 12.710 und den DRAM-Traffic von 339 KB auf 177 KB; die Ausgabe stimmt bis auf 3e-8 mit onnxruntime überein.</p>
+              <p>Ein Deep-Learning-Compiler-Backend, das ONNX über eigene MLIR-Dialekte in einen binären Befehlsstrom für eine simulierte NPU übersetzt. Bei einem kleinen Stapel aus Faltung, Batch-Norm und ReLU senkt -O2 die Instruktionszahl von 23 auf 15. Bei knappem Speicher beseitigt Tiling alle drei Spills in einem Inception-Block und senkt dessen DRAM-Traffic um 42 %.</p>
             </li>
             <li class="work-item">
               <a href="https://github.com/Olajide-Badejo/Parallel-Numerical-Library" target="_blank" rel="noopener">Parallel-Numerical-Library</a>
